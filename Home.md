@@ -1,2 +1,2 @@
-# Home
-Welcome! This right here is a _test_
+# Welcome!
+This right here is a _test_
